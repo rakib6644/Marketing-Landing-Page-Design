@@ -1,0 +1,393 @@
+/* ======================================================
+Color variable
+====================================================== */
+:root {
+    --primary-color: #2490ff;
+    --secondary-color: #0a0a0a;
+    --light-color: #fff;
+
+    --body-color: #f6fbff;
+    --body-text-color: #5e5e5e;
+
+    --shadow: rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-color);
+    color: var(--body-text-color);
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.header {
+    background-color: var(--light-color);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.menu {
+    display: flex;
+    gap: 10px;
+}
+
+.menu a {
+    color: var(--body-text-color);
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.menu a:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.mb-menu {
+    display: none;
+}
+
+.mb-menu i {
+    width: 55px;
+    font-size: 24px;
+    padding: 15px;
+    cursor: pointer;
+    color: var(--secondary-color);
+    border: 1px solid #e6e6e6;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.mb-menu i:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.hero {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    padding: 100px 0;
+    margin-bottom: 30px;
+}
+
+.hero-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.text {
+    width: 50%;
+}
+
+.text h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.text button {
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: 1px solid var(--light-color);
+    outline: none;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.text button:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.image img {
+    width: 600px;
+}
+
+.feature-section,
+.pricing-section {
+    padding: 50px 0;
+}
+
+.feature,
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--light-color);
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 2px 2px 10px var(--shadow);
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 7px 7px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.feature i {
+    font-size: 32px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.pricing-section .title {
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 100px;
+    position: relative;
+}
+
+.pricing-section .title::after {
+    content: '';
+    width: 200px;
+    height: 5px;
+    background-color: var(--secondary-color);
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+.pricing-section .card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.pricing {
+    gap: 50px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.list > p {
+    background-color: #f9f9f9;
+    text-align: left;
+    padding: 10px 40px;
+    margin-block: 10px;
+    border-radius: 10px;
+}
+
+.list > p:last-child {
+    border: none;
+}
+
+.list > p .fa-check,
+.list > p .fa-circle-xmark {
+    font-size: 15px;
+    margin-right: 7px;
+}
+
+.list > p .fa-check {
+    color: #0fbd3a;
+}
+
+.list > p .fa-circle-xmark {
+    color: #f8430c;
+}
+
+footer {
+    background-color: var(--secondary-color);
+    padding: 30px 0;
+    color: var(--light-color);
+    margin-top: 30px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 1024px) {
+    .container,
+    .hero-container {
+        max-width: 900px;
+        padding: 0 30px;
+    }
+
+    .feature-section,
+    .pricing-section {
+        padding: 30px 0;
+    }
+
+    .image img {
+        width: 450px;
+    }
+
+    .pricing {
+        gap: 30px;
+    }
+
+    .list > p {
+        padding: 10px 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container,
+    .hero-container {
+        max-width: 720px;
+        padding: 0 20px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .image img {
+        width: 350px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .mb-menu {
+        display: block;
+    }
+
+    .pricing,
+    .feature {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .list > p {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .container,
+    .hero-container {
+        max-width: 400px;
+        padding: 0 20px;
+    }
+
+    .header {
+        padding: 10px 0;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .mb-menu i {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .hero-container {
+        flex-direction: column;
+    }
+
+    .text {
+        width: 100%;
+        text-align: center;
+        order: 2;
+    }
+
+    .image img {
+        width: 100%;
+        order: 1;
+    }
+
+    .feature-section,
+    .pricing-section {
+        padding: 30px 0;
+    }
+
+    .pricing-section .title {
+        margin-bottom: 50px;
+    }
+
+    .pricing,
+    .feature {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 50px;
+    }
+
+    .list > p {
+        padding: 10px 20px;
+    }
+
+    .footer {
+        display: block;
+        text-align: center;
+    }
+
+    .footer > * {
+        margin-block: 10px;
+    }
+}
